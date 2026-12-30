@@ -1,0 +1,43 @@
+Structured Data Ingest
+
+[
+    {
+        "source_url" : "refs/heads/main/ShoppingMart_StructuredData/Orders_Data.csv",
+        "sink_folder" : "ShoppingMart_Bronze_Orders",
+        "sink_file" : "ShoppingMart_orders.csv"
+    },
+    {
+         "source_url" : "refs/heads/main/ShoppingMart_StructuredData/customers.csv",
+        "sink_folder" : "ShoppingMart_Bronze_Customers",
+        "sink_file" : "ShoppingMart_customers.csv"
+
+    },
+    {
+        "source_url" : "refs/heads/main/ShoppingMart_StructuredData/products.csv",
+        "sink_folder" : "ShoppingMart_Bronze_Products",
+        "sink_file" : "ShoppingMart_products.csv"
+
+    }
+]
+
+Unstrutured Data
+
+[
+    {
+        "source_url" : "refs/heads/main/ShoppingMart_UnstructuredData/reviews.json",
+        "sink_folder" : "ShoppingMart_Bronze_Reviews",
+        "sink_file" : "ShoppingMart_review.json"
+    },
+    {
+         "source_url" : "refs/heads/main/ShoppingMart_UnstructuredData/social_media.json",
+        "sink_folder" : "ShoppingMart_Bronze_Social_Media",
+        "sink_file" : "ShoppingMart_social_media.json"
+
+    },
+    {
+        "source_url" : "refs/heads/main/ShoppingMart_UnstructuredData/web_logs.json",
+        "sink_folder" : "ShoppingMart_Bronze_Web_Logs",
+        "sink_file" : "ShoppingMart_web_logs.json"
+
+    }
+]
